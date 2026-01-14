@@ -1,0 +1,13 @@
+@import "tailwindcss";
+
+@theme {
+  --color-mainBlack: #0c0e1d;
+  --color-second-black: #211f36;
+  --color-black-hover: #616083;
+  --color-main-green: #51faaa;
+  --color-main-pink: #ff81ff;
+  --color-mainWhite: #ddd;
+  --color-triangle-green: #2dd185;
+  --inset-shadow-greenBtn: inset 2px 3px 29px -18px rgba(81, 250, 170, 1);
+  --breakpoint-450: 450px;
+}
